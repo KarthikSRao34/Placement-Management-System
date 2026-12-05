@@ -1,0 +1,4 @@
+Student Name: Rahul
+Department: CSE
+Eligibility: Pending
+CGPA: 8.5
