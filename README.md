@@ -1,4 +1,4 @@
-# College Placement Management System - Student Module
+# College Placement Management System
 
-A system to manage student registration, company job postings,
-placement applications and eligibility verification.
+Student Profile Management Module
+Company and Job Posting Management Module
