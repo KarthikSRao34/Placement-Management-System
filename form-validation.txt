@@ -1,0 +1,5 @@
+Application Form Validation
+
+Student name is required.
+Email address is required.
+Company selection is required.
