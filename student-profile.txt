@@ -3,3 +3,4 @@ Student Profile Module
 Phone: 9876543210
 Address: Bengaluru
 Course: CSE
+Profile editing and updating enabled
