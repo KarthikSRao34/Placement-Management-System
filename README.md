@@ -1,4 +1,4 @@
-# Placement System - Main Version
+# Placement System - Main Abort Version
 
 Student Profile Management Module
 Company and Job Posting Management Module
