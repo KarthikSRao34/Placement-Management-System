@@ -3,3 +3,4 @@ Company Job Posting Module
 Company: Google
 Role: Software Engineer
 Package: 20 LPA
+Required Skills: C++, Python and SQL
