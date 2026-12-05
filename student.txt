@@ -5,3 +5,4 @@ Department: Information Science
 Eligibility: Eligible
 
 CGPA: 9.0
+Improved student dashboard

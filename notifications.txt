@@ -1,0 +1,5 @@
+Notification Module
+
+Email notifications
+Application status notifications
+Company update notifications
