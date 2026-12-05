@@ -1,4 +1,7 @@
-Student Name: Rahul
-Department: CSE
-Eligibility: Pending
-CGPA: 8.5
+Student Name: Rahul Kumar
+
+Department: Information Science
+
+Eligibility: Eligible
+
+CGPA: 9.0
