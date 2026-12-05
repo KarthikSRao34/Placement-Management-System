@@ -1,0 +1,3 @@
+Project Development Notes
+The project contains student and company management modules.
+System maintenance information
