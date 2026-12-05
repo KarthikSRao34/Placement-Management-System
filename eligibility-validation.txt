@@ -1,0 +1,4 @@
+Eligibility Validation
+
+Minimum CGPA: 7.0
+Students with active backlogs are not eligible.
