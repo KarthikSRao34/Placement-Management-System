@@ -1,0 +1,5 @@
+Application Workflow
+
+1. Student selects company.
+2. Student submits application.
+3. Application is reviewed.
