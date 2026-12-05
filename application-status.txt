@@ -1,0 +1,7 @@
+Application Status
+
+Applied
+Under Review
+Shortlisted
+Rejected
+Selected
