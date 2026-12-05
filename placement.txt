@@ -1,3 +1,4 @@
 Application ID: 101
 Student: Rahul
 Status: Applied
+Incorrect Rule: Minimum CGPA is 9.9
